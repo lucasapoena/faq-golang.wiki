@@ -1,5 +1,3 @@
-# 🔹 Fase 2 — Projetos Iniciais
-
 Objetivo: Consolidar os fundamentos criando pequenos projetos práticos.
 
 ## 📖 Projetos sugeridos
