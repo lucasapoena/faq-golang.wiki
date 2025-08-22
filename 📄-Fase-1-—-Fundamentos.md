@@ -1,5 +1,3 @@
-# 🔹 Fase 1 — Fundamentos
-
 Objetivo: Aprender a sintaxe básica do Go e entender os conceitos principais.
 
 ## 📖 Conteúdo
