@@ -11,7 +11,7 @@ Objetivo: Aprender a sintaxe básica do Go e entender os conceitos principais.
 - Interfaces
 - Módulos (`go mod`)
 
-## ✅ Exercícios sugeridos
-- Criar um programa que calcule a média de notas.
-- Criar um gerador de tabuada.
-- Criar um CRUD simples em memória para gerenciar contatos.
+## ✅ Exercícios
+- [ ] Criar um programa que calcule a média de notas.
+- [ ] Criar um gerador de tabuada.
+- [ ] Criar um CRUD simples em memória para gerenciar contatos.
